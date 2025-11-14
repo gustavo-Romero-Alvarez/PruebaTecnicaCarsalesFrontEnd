@@ -1,71 +1,67 @@
-<<<<<<< HEAD
-# PruebaTecnicaCarsalesFrontEnd
+PruebaTecnicaCarsales
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.2.
+BFF (.NET 8) + Frontend (Angular 18)
+Proyecto que consume la API pública de Rick and Morty (https://rickandmortyapi.com/
+) a través de un Backend-for-Frontend.
 
-## Development server
+PruebaTecnicaCarsalesFrontEnd
 
-To start a local development server, run:
+Este proyecto fue generado utilizando Angular CLI
+ versión 20.3.2.
 
-```bash
+Servidor de desarrollo
+
+Para iniciar el servidor local de desarrollo, ejecuta:
+
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
 
-## Code scaffolding
+Una vez iniciado, abre tu navegador y navega a http://localhost:4200/.
+La aplicación recargará automáticamente cada vez que modifiques un archivo fuente.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Generación de código (Scaffolding)
 
-```bash
-ng generate component component-name
-```
+Angular CLI incluye herramientas de generación de código.
+Para crear un nuevo componente, ejecuta:
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+ng generate component nombre-componente
 
-```bash
+
+Para ver la lista completa de esquemas disponibles (componentes, directivas, pipes, etc.):
+
 ng generate --help
-```
 
-## Building
+Construcción del proyecto
 
-To build the project run:
+Para compilar el proyecto, ejecuta:
 
-```bash
 ng build
-```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
-## Running unit tests
+Esto generará los archivos compilados en el directorio dist/.
+La compilación en modo producción optimiza el rendimiento y tamaño final de la aplicación.
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+Ejecución de pruebas unitarias
 
-```bash
+Para ejecutar las pruebas unitarias con Karma
+:
+
 ng test
-```
 
-## Running end-to-end tests
+Pruebas end-to-end (e2e)
 
-For end-to-end (e2e) testing, run:
+Para ejecutar pruebas end-to-end:
 
-```bash
 ng e2e
-```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
 
-## Additional Resources
+Angular CLI no incluye un framework e2e por defecto, así que puedes elegir el que mejor se adapte a tus necesidades (Cypress, Playwright, etc.).
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-=======
-# PruebaTecnicaCarsales
+Estructura del repositorio
 
-**BFF (.NET 8) + Frontend (Angular 18)**  
-Consumo de la API pública Rick and Morty (https://rickandmortyapi.com/) a través de un Backend-for-Frontend.
+/PruebaTecnicaCarsalesBack → Backend .NET 8 (BFF)
 
----
+/PruebaTecnicaCarsalesFrontEnd → Frontend Angular 18
 
-## Estructura del repo
+Comunicación → Frontend ⇆ BFF ⇆ API Rick and Mort
 
->>>>>>> ba8dad3d3be2a0b81a749161726192f5049f384d
