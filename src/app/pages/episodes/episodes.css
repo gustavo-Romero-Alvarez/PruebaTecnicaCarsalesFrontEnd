@@ -1,0 +1,80 @@
+/* GRID */
+.episodes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 24px;
+  background: #f3f4f6; /* gris suave */
+}
+
+/* CARD */
+.episode-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.18s ease-in-out, box-shadow 0.2s ease;
+}
+
+.episode-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.12);
+}
+
+/* TITULOS */
+.episode-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937; /* gris oscuro */
+}
+
+/* TEXTO */
+.episode-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #4b5563; /* gris medio */
+}
+
+/* PAGINACIÓN */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  padding: 24px;
+}
+
+/* BOTONES */
+.pagination button {
+  padding: 10px 20px;
+  background: #2563eb; /* azul */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.pagination button:hover {
+  background: #1d4ed8; /* azul más oscuro */
+  transform: scale(1.05);
+}
+
+.pagination button:disabled {
+  background: #9ca3af; /* gris */
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ANIMACIÓN SUAVE */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.episode-card {
+  animation: fadeIn 0.3s ease both;
+}

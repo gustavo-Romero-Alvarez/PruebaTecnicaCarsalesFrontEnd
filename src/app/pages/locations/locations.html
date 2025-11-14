@@ -1,0 +1,16 @@
+<div *ngIf="locations() as data">
+
+  <div class="locations-grid">
+    <div class="card" *ngFor="let loc of data.results">
+      <h3>{{ loc.name }}</h3>
+      <p>Tipo: {{ loc.type }}</p>
+      <p>Dimensión: {{ loc.dimension }}</p>
+    </div>
+  </div>
+
+  <div class="pagination">
+    <button (click)="prev()" [disabled]="!data.info.prev">Anterior</button>
+    <button (click)="next()" [disabled]="!data.info.next">Siguiente</button>
+  </div>
+
+</div>

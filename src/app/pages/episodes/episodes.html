@@ -1,0 +1,21 @@
+<h1>Episodios</h1>
+
+<div class="episodes">
+  <div class="episode-card" *ngFor="let ep of episodes()">
+    <h3>{{ ep.name }}</h3>
+    <p><strong>Fecha:</strong> {{ ep.air_date }}</p>
+    <p><strong>Código:</strong> {{ ep.episode }}</p>
+  </div>
+</div>
+
+<div class="pagination">
+  <button (click)="prevPage()" [disabled]="currentPage() === 1">
+    Anterior
+  </button>
+
+  <span>Página {{ currentPage() }} de {{ totalPages() }}</span>
+
+  <button (click)="nextPage()" [disabled]="currentPage() === totalPages()">
+    Siguiente
+  </button>
+</div>

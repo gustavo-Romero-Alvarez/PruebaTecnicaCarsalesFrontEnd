@@ -1,0 +1,140 @@
+/* FILTROS */
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filters input,
+.filters select {
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.filters input:focus,
+.filters select:focus {
+  outline: none;
+  border-color: #6c63ff;
+  box-shadow: 0 0 4px rgba(108, 99, 255, 0.6);
+}
+
+/* GRID DE PERSONAJES */
+.characters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+/* TARJETAS */
+.card {
+  border: 1px solid #e0e0e0;
+  padding: 14px;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: #fafafa;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* IMÁGENES */
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* PAGINACIÓN */
+.pagination {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* BOTONES DE PAGINACIÓN */
+.pagination button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Botón anterior */
+.pagination button:first-child {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+.pagination button:first-child:hover:not(:disabled) {
+  background-color: #e05656;
+}
+
+/* Botón siguiente */
+.pagination button:last-child {
+  background-color: #6c63ff;
+  color: white;
+}
+
+.pagination button:last-child:hover:not(:disabled) {
+  background-color: #574fe6;
+}
+
+/* Estado deshabilitado */
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+.search-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #4caf50;
+  color: white;
+  transition: background 0.25s ease, transform 0.15s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.search-btn:hover {
+  background-color: #3e9142;
+  transform: translateY(-2px);
+}
+
+.search-btn:active {
+  transform: translateY(0px);
+}
+
+.search-btn .icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-btn svg {
+  width: 18px;
+  height: 18px;
+}

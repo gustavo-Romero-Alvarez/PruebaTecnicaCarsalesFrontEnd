@@ -1,0 +1,73 @@
+/* --- GRID --- */
+.locations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 18px;
+  padding: 10px;
+}
+
+/* --- CARD --- */
+.card {
+  background: #ffffff;
+  border: 1px solid #dfe3e8;
+  padding: 18px;
+  border-radius: 10px;
+
+  /* Sombra elegante */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* --- TITULO --- */
+.card h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+/* --- TEXTO --- */
+.card p {
+  margin: 4px 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+
+/* --- PAGINATION --- */
+.pagination {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* --- BOTONES --- */
+.pagination button {
+  background: #4b9fff;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+
+  font-size: 0.95rem;
+  border-radius: 8px;
+
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #1f7be9;
+  transform: translateY(-2px);
+}
+
+.pagination button:disabled {
+  background: #b6c7dd;
+  cursor: not-allowed;
+  transform: none;
+}
